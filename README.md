@@ -7,7 +7,8 @@
   <li><a href="https://geode-sdk.org/mods/teamtcm.geometry-dash-odyssey"><b>Geometry Dash Odyssey</b></a>: whole fanmade spin-off of the game with unique features.</li>
   <li><a href="https://github.com/MasterL500/TreasureChecklist-Geode"><b>Treasure Checklist</b></a>: a QoL add-on that counts the rewards you recieved from chest unlocks.</li>
   <li><a href="https://github.com/MasterL500/ShoppingList-geode"><b>Shopping List</b></a>: a major QoL add-on that counts the items you bought from the shops.</li>
-  <li>Few more...</li>
+  <li><a href="https://github.com/MasterL500/IconGallery-geode"><b>Icon Gallery</b></a>: An index to download custom icons in-game.</li>
+  <li>A few more mods for QoL features in game...</li>
 </ul>
 
 <h2 align="left">Tecnologies and tools I know:</h2>
