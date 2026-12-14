@@ -1,6 +1,4 @@
-<h2 align="left">Believe me, whatever I am doing... I have no idea either</h2>
-
-<p>Personal github of a 28-Year old Venezuelan, known online as <b>ML5</b> or <b>ML500</b>. For now, most of the programming projects that you will find publicly here are mods for the game <a href="https://store.steampowered.com/app/322170/Geometry_Dash/"><b>Geometry Dash</b></a></p>
+<p>Personal github of a 29-Year old Venezuelan, known online as <b>ML5</b> or <b>ML500</b>. For now, most of the programming projects that you will find publicly here are mods for the game <a href="https://store.steampowered.com/app/322170/Geometry_Dash/"><b>Geometry Dash</b></a></p>
 
 <h2 align="left">Main projects I have done in Geometry Dash:</h2>
 <ul>
